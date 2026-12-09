@@ -1,20 +1,20 @@
 {
-  "name": "interrogate",
-  "package": "interrogate",
-  "version": "1.0.0",
-  "title": "مكتبة interrogate — مكتبة interrogate للغة APL للغة APL",
-  "description": "مكتبة interrogate للغة APL. كلمات عربية للغة APL تلف حزمة interrogate.",
-  "entry": "interrogate_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "interrogate"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "interrogate"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-interrogate"
+ "name": "interrogate",
+ "package": "interrogate",
+ "version": "1.0.0",
+ "title": "مكتبة interrogate للغة APL",
+ "description": "مكتبة interrogate للغة APL. كلمات عربية للغة APL تلف حزمة interrogate.",
+ "entry": "interrogate_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "interrogate"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "interrogate"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-interrogate"
 }
