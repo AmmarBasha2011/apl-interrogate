@@ -3,7 +3,7 @@
  "package": "interrogate",
  "version": "1.0.0",
  "title": "مكتبة interrogate للغة APL",
- "description": "مكتبة interrogate للغة APL. كلمات عربية للغة APL تلف حزمة interrogate.",
+ "description": "قياس تغطية التوصيفات في الشيفرة بأسماء عربية: قراءة إعدادات pyproject وsetup.cfg.",
  "entry": "interrogate_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
